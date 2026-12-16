@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nikan-1ui.github.io/khodro-shop/sitemap.xml
