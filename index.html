@@ -1,18 +1,28 @@
+```html
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>یدک‌پلاس | فروشگاه شمع و وایر خودرو</title>
-  <meta name="description" content="یدک‌پلاس؛ فروشگاه تخصصی شمع و وایر خودرو با معرفی مشخصات محصولات، مقایسه و انتخاب آسان قطعات خودرو.">
+
+  <meta name="description" content="یدک‌پلاس؛ فروشگاه تخصصی شمع و وایر خودرو با معرفی مشخصات محصولات، قیمت و اطلاعات کاربردی برای انتخاب قطعه مناسب خودرو.">
+
   <meta name="robots" content="index, follow">
+
   <link rel="canonical" href="https://nikan-1ui.github.io/khodro-shop/">
+
   <meta name="theme-color" content="#101b2b">
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="یدک‌پلاس | فروشگاه شمع و وایر خودرو">
   <meta property="og:description" content="فروشگاه تخصصی شمع و وایر خودرو با مشخصات محصولات و انتخاب آسان.">
   <meta property="og:url" content="https://nikan-1ui.github.io/khodro-shop/">
   <meta property="og:locale" content="fa_IR">
+
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -24,9 +34,12 @@
     "priceRange": "$$"
   }
   </script>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <div class="top-strip">
     <div class="container top-inner">
       <span>فروش تخصصی قطعات خودرو</span>
@@ -36,134 +49,631 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#" aria-label="صفحه اصلی یدک پلاس">
+
+      <a class="brand" href="#home" aria-label="صفحه اصلی یدک پلاس">
         <span class="brand-mark">ی+</span>
-        <span><strong>یدک‌پلاس</strong><small>قطعه درست، انتخاب مطمئن</small></span>
+        <span>
+          <strong>یدک‌پلاس</strong>
+          <small>قطعه درست، انتخاب مطمئن</small>
+        </span>
       </a>
+
       <nav class="main-nav" aria-label="منوی اصلی">
         <a href="#home">خانه</a>
         <a href="#products">محصولات</a>
         <a href="#about">درباره ما</a>
         <a href="#contact">تماس با ما</a>
       </nav>
+
       <div class="header-actions">
         <button class="icon-btn search-toggle" aria-label="رفتن به جستجو" title="جستجو">⌕</button>
+
         <button class="cart-button" id="openCart" aria-label="سبد خرید">
-          <span>سبد خرید</span><b id="cartCount">۰</b>
+          <span>سبد خرید</span>
+          <b id="cartCount">۰</b>
         </button>
+
         <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
       </div>
+
     </div>
   </header>
 
   <main>
+
+    <!-- Hero -->
     <section class="hero" id="home">
       <div class="container hero-grid">
+
         <div class="hero-copy">
-          <div class="eyebrow"><span></span> فروشگاه تخصصی لوازم خودرو</div>
-          <h1>برای عملکرد بهتر خودرو،<br><em>انتخاب درست</em> داشته باشید.</h1>
-          <p>شمع و وایر خودرو را با اطلاعات شفاف، مشخصات کاربردی و انتخاب آسان بررسی کنید. دسته‌بندی‌های جدید قطعات خودرو نیز به‌مرور به فروشگاه اضافه می‌شوند.</p>
+
+          <div class="eyebrow">
+            <span></span>
+            فروشگاه تخصصی لوازم خودرو
+          </div>
+
+          <h1>
+            فروشگاه شمع و وایر خودرو،
+            <br>
+            <em>انتخاب درست</em> برای خودروی شما
+          </h1>
+
+          <p>
+            در یدک‌پلاس می‌توانید شمع خودرو و وایر شمع را با مشخصات،
+            قیمت و اطلاعات کاربردی بررسی کنید و محصول مناسب خودروی خود
+            را راحت‌تر انتخاب کنید.
+          </p>
+
           <div class="hero-buttons">
-            <a class="btn btn-primary" href="#products">مشاهده محصولات <span>←</span></a>
-            <a class="btn btn-outline" href="#about">درباره فروشگاه</a>
+            <a class="btn btn-primary" href="#products">
+              مشاهده محصولات
+              <span>←</span>
+            </a>
+
+            <a class="btn btn-outline" href="#about">
+              درباره فروشگاه
+            </a>
           </div>
+
           <div class="hero-trust">
-            <div><b>۰۲</b><span>دسته محصول فعال</span></div>
-            <div><b>۱۰۰٪</b><span>توضیحات شفاف</span></div>
-            <div><b>+</b><span>آماده توسعه</span></div>
+            <div>
+              <b>۰۲</b>
+              <span>دسته محصول فعال</span>
+            </div>
+
+            <div>
+              <b>۱۰۰٪</b>
+              <span>توضیحات شفاف</span>
+            </div>
+
+            <div>
+              <b>+</b>
+              <span>آماده توسعه</span>
+            </div>
           </div>
+
         </div>
+
         <div class="hero-art" aria-label="تصویر گرافیکی شمع خودرو">
           <div class="art-glow"></div>
-          <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
-          <div class="product-orbit orbit-a"></div><div class="product-orbit orbit-b"></div>
+          <div class="spark spark-one">✦</div>
+          <div class="spark spark-two">✧</div>
+
+          <div class="product-orbit orbit-a"></div>
+          <div class="product-orbit orbit-b"></div>
+
           <div class="plug">
-            <div class="plug-cap"></div><div class="plug-neck"></div><div class="plug-hex"></div>
-            <div class="plug-body"></div><div class="plug-thread"></div><div class="plug-tip"></div>
+            <div class="plug-cap"></div>
+            <div class="plug-neck"></div>
+            <div class="plug-hex"></div>
+            <div class="plug-body"></div>
+            <div class="plug-thread"></div>
+            <div class="plug-tip"></div>
           </div>
-          <div class="art-label"><span class="pulse"></span> قطعات منتخب خودرو</div>
-          <div class="art-card"><small>دسته‌بندی فعلی</small><strong>شمع و وایر</strong><span>انتخابی برای سرویس بهتر</span></div>
+
+          <div class="art-label">
+            <span class="pulse"></span>
+            قطعات منتخب خودرو
+          </div>
+
+          <div class="art-card">
+            <small>دسته‌بندی فعلی</small>
+            <strong>شمع و وایر</strong>
+            <span>انتخابی برای سرویس بهتر</span>
+          </div>
         </div>
+
       </div>
     </section>
 
+    <!-- Benefits -->
     <section class="benefits">
       <div class="container benefit-grid">
-        <article><span class="benefit-icon">✓</span><div><b>مشخصات قابل بررسی</b><small>اطلاعات هر محصول پیش از سفارش</small></div></article>
-        <article><span class="benefit-icon">⌕</span><div><b>جستجوی سریع</b><small>پیدا کردن محصول موردنظر</small></div></article>
-        <article><span class="benefit-icon">▣</span><div><b>سبد خرید آسان</b><small>افزودن و مدیریت محصولات</small></div></article>
+
+        <article>
+          <span class="benefit-icon">✓</span>
+          <div>
+            <b>مشخصات قابل بررسی</b>
+            <small>اطلاعات هر محصول پیش از سفارش</small>
+          </div>
+        </article>
+
+        <article>
+          <span class="benefit-icon">⌕</span>
+          <div>
+            <b>جستجوی سریع</b>
+            <small>پیدا کردن محصول موردنظر</small>
+          </div>
+        </article>
+
+        <article>
+          <span class="benefit-icon">▣</span>
+          <div>
+            <b>سبد خرید آسان</b>
+            <small>افزودن و مدیریت محصولات</small>
+          </div>
+        </article>
+
       </div>
     </section>
 
+    <!-- Products -->
     <section class="section container" id="products">
+
       <div class="section-heading">
-        <div><div class="eyebrow">فروشگاه یدک‌پلاس</div><h2>محصولات فروشگاه</h2><p>محصول مناسب خودرویتان را از میان دسته‌بندی‌های فعال پیدا کنید.</p></div>
-        <span class="product-count" id="productCount">۴ محصول</span>
-      </div>
-      <div class="shop-toolbar">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="نام محصول یا خودرو را جستجو کنید..." aria-label="جستجوی محصولات"></label>
-        <div class="filter-group" role="group" aria-label="فیلتر دسته‌بندی">
-          <button class="filter active" data-filter="all">همه محصولات</button>
-          <button class="filter" data-filter="plug">شمع خودرو</button>
-          <button class="filter" data-filter="wire">وایر شمع</button>
+        <div>
+          <div class="eyebrow">فروشگاه یدک‌پلاس</div>
+
+          <h2>شمع و وایر خودرو</h2>
+
+          <p>
+            انواع شمع خودرو و وایر شمع را بررسی کنید و محصول مناسب
+            خودروی خود را از میان محصولات فروشگاه انتخاب کنید.
+          </p>
         </div>
+
+        <span class="product-count" id="productCount">
+          ۴ محصول
+        </span>
+      </div>
+
+      <div class="shop-toolbar">
+
+        <label class="search-box">
+          <span>⌕</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="نام محصول یا خودرو را جستجو کنید..."
+            aria-label="جستجوی محصولات"
+          >
+        </label>
+
+        <div class="filter-group" role="group" aria-label="فیلتر دسته‌بندی">
+
+          <button class="filter active" data-filter="all">
+            همه محصولات
+          </button>
+
+          <button class="filter" data-filter="plug">
+            شمع خودرو
+          </button>
+
+          <button class="filter" data-filter="wire">
+            وایر شمع
+          </button>
+
+        </div>
+
         <select id="sortSelect" aria-label="مرتب‌سازی محصولات">
           <option value="default">مرتب‌سازی: پیش‌فرض</option>
           <option value="low">ارزان‌ترین</option>
           <option value="high">گران‌ترین</option>
           <option value="name">نام محصول</option>
         </select>
+
       </div>
+
       <div class="product-grid" id="productGrid">
-        <article class="product-card" data-category="plug" data-price="450000" data-name="شمع پایه کوتاه NGK">
-          <div class="product-visual visual-plug"><span class="tag">پرفروش</span><div class="mini-plug"><i></i><b></b><em></em></div><span class="visual-caption">NGK · SPARK PLUG</span></div>
-          <div class="product-info"><div class="product-meta"><span>شمع خودرو</span><span class="stock">موجودی نمونه</span></div><h3>شمع پایه کوتاه NGK</h3><p>مناسب برخی خودروهای داخلی؛ سازگاری را پیش از خرید بررسی کنید.</p><div class="product-bottom"><strong>۴۵۰,۰۰۰ <small>تومان</small></strong><button class="add-btn" data-id="p1">افزودن به سبد <b>＋</b></button></div></div>
+
+        <!-- Product 1 -->
+        <article
+          class="product-card"
+          data-category="plug"
+          data-price="450000"
+          data-name="شمع پایه کوتاه NGK"
+        >
+
+          <div class="product-visual visual-plug">
+
+            <span class="tag">پرفروش</span>
+
+            <div class="mini-plug">
+              <i></i>
+              <b></b>
+              <em></em>
+            </div>
+
+            <span class="visual-caption">
+              NGK · SPARK PLUG
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>شمع خودرو</span>
+              <span class="stock">موجودی نمونه</span>
+            </div>
+
+            <h3>شمع پایه کوتاه NGK</h3>
+
+            <p>
+              شمع پایه کوتاه NGK برای برخی خودروهای داخلی؛
+              سازگاری محصول را با مدل خودرو و موتور پیش از خرید بررسی کنید.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>
+                ۴۵۰,۰۰۰
+                <small>تومان</small>
+              </strong>
+
+              <button class="add-btn" data-id="p1">
+                افزودن به سبد
+                <b>＋</b>
+              </button>
+
+            </div>
+
+          </div>
         </article>
-        <article class="product-card" data-category="plug" data-price="620000" data-name="شمع سوزنی ایریدیوم">
-          <div class="product-visual visual-iridium"><span class="tag tag-dark">کیفیت ویژه</span><div class="mini-plug iridium"><i></i><b></b><em></em></div><span class="visual-caption">IRIDIUM · PERFORMANCE</span></div>
-          <div class="product-info"><div class="product-meta"><span>شمع خودرو</span><span class="stock">موجودی نمونه</span></div><h3>شمع سوزنی ایریدیوم</h3><p>طراحی سوزنی؛ انتخاب نهایی بر اساس مدل و موتور خودرو.</p><div class="product-bottom"><strong>۶۲۰,۰۰۰ <small>تومان</small></strong><button class="add-btn" data-id="p2">افزودن به سبد <b>＋</b></button></div></div>
+
+        <!-- Product 2 -->
+        <article
+          class="product-card"
+          data-category="plug"
+          data-price="620000"
+          data-name="شمع سوزنی ایریدیوم"
+        >
+
+          <div class="product-visual visual-iridium">
+
+            <span class="tag tag-dark">کیفیت ویژه</span>
+
+            <div class="mini-plug iridium">
+              <i></i>
+              <b></b>
+              <em></em>
+            </div>
+
+            <span class="visual-caption">
+              IRIDIUM · PERFORMANCE
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>شمع خودرو</span>
+              <span class="stock">موجودی نمونه</span>
+            </div>
+
+            <h3>شمع سوزنی ایریدیوم</h3>
+
+            <p>
+              شمع سوزنی ایریدیوم با طراحی ویژه؛
+              انتخاب نهایی باید بر اساس مدل خودرو و مشخصات موتور انجام شود.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>
+                ۶۲۰,۰۰۰
+                <small>تومان</small>
+              </strong>
+
+              <button class="add-btn" data-id="p2">
+                افزودن به سبد
+                <b>＋</b>
+              </button>
+
+            </div>
+
+          </div>
         </article>
-        <article class="product-card" data-category="wire" data-price="780000" data-name="دست کامل وایر شمع">
-          <div class="product-visual visual-wire"><span class="tag">دست کامل</span><div class="wire-art"><i></i><i></i><i></i><i></i></div><span class="visual-caption">IGNITION CABLE SET</span></div>
-          <div class="product-info"><div class="product-meta"><span>وایر شمع</span><span class="stock">موجودی نمونه</span></div><h3>دست کامل وایر شمع</h3><p>مجموعه وایر؛ نوع اتصال و سازگاری با خودرو باید بررسی شود.</p><div class="product-bottom"><strong>۷۸۰,۰۰۰ <small>تومان</small></strong><button class="add-btn" data-id="p3">افزودن به سبد <b>＋</b></button></div></div>
+
+        <!-- Product 3 -->
+        <article
+          class="product-card"
+          data-category="wire"
+          data-price="780000"
+          data-name="دست کامل وایر شمع"
+        >
+
+          <div class="product-visual visual-wire">
+
+            <span class="tag">دست کامل</span>
+
+            <div class="wire-art">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
+            <span class="visual-caption">
+              IGNITION CABLE SET
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>وایر شمع</span>
+              <span class="stock">موجودی نمونه</span>
+            </div>
+
+            <h3>دست کامل وایر شمع</h3>
+
+            <p>
+              مجموعه وایر شمع خودرو؛
+              نوع اتصال و سازگاری مجموعه را با مدل خودرو پیش از خرید بررسی کنید.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>
+                ۷۸۰,۰۰۰
+                <small>تومان</small>
+              </strong>
+
+              <button class="add-btn" data-id="p3">
+                افزودن به سبد
+                <b>＋</b>
+              </button>
+
+            </div>
+
+          </div>
         </article>
-        <article class="product-card" data-category="wire" data-price="950000" data-name="وایر تقویتی خودرو">
-          <div class="product-visual visual-wire2"><span class="tag tag-dark">ویژه</span><div class="wire-art thick"><i></i><i></i><i></i><i></i></div><span class="visual-caption">HIGH PERFORMANCE</span></div>
-          <div class="product-info"><div class="product-meta"><span>وایر شمع</span><span class="stock">موجودی نمونه</span></div><h3>وایر تقویتی خودرو</h3><p>برای انتخاب صحیح، مشخصات فنی و مدل خودرو را تطبیق دهید.</p><div class="product-bottom"><strong>۹۵۰,۰۰۰ <small>تومان</small></strong><button class="add-btn" data-id="p4">افزودن به سبد <b>＋</b></button></div></div>
+
+        <!-- Product 4 -->
+        <article
+          class="product-card"
+          data-category="wire"
+          data-price="950000"
+          data-name="وایر تقویتی خودرو"
+        >
+
+          <div class="product-visual visual-wire2">
+
+            <span class="tag tag-dark">ویژه</span>
+
+            <div class="wire-art thick">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
+            <span class="visual-caption">
+              HIGH PERFORMANCE
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>وایر شمع</span>
+              <span class="stock">موجودی نمونه</span>
+            </div>
+
+            <h3>وایر تقویتی خودرو</h3>
+
+            <p>
+              وایر تقویتی خودرو برای کاربردهای مختلف؛
+              پیش از انتخاب، مشخصات فنی و مدل خودرو را تطبیق دهید.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>
+                ۹۵۰,۰۰۰
+                <small>تومان</small>
+              </strong>
+
+              <button class="add-btn" data-id="p4">
+                افزودن به سبد
+                <b>＋</b>
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
       </div>
-      <div class="empty-state" id="emptyState" hidden>محصولی با این مشخصات پیدا نشد. عبارت جستجو یا فیلتر را تغییر دهید.</div>
-      <p class="demo-note">توجه: نام، قیمت و وضعیت موجودی محصولات این نسخه نمایشی هستند و باید با اطلاعات واقعی فروشگاه جایگزین شوند.</p>
+
+      <div class="empty-state" id="emptyState" hidden>
+        محصولی با این مشخصات پیدا نشد.
+        عبارت جستجو یا فیلتر را تغییر دهید.
+      </div>
+
+      <p class="demo-note">
+        توجه: نام، قیمت و وضعیت موجودی محصولات این نسخه نمایشی هستند
+        و باید با اطلاعات واقعی فروشگاه جایگزین شوند.
+      </p>
+
     </section>
 
+    <!-- Categories -->
     <section class="category-banner">
+
       <div class="container category-inner">
-        <div><div class="eyebrow">در حال توسعه</div><h2>قطعات بیشتری در راه است</h2><p>ساختار فروشگاه طوری طراحی شده که بتوان دسته‌بندی‌هایی مثل فیلترها، لنت ترمز و سایر لوازم خودرو را در آینده اضافه کرد.</p></div>
-        <div class="coming-list"><span>شمع خودرو <b>فعال</b></span><span>وایر شمع <b>فعال</b></span><span>فیلترها <b>به‌زودی</b></span><span>لوازم مصرفی <b>به‌زودی</b></span></div>
+
+        <div>
+
+          <div class="eyebrow">در حال توسعه</div>
+
+          <h2>قطعات بیشتری در راه است</h2>
+
+          <p>
+            ساختار فروشگاه طوری طراحی شده که بتوان دسته‌بندی‌هایی مثل
+            فیلترها، لنت ترمز و سایر لوازم خودرو را در آینده اضافه کرد.
+          </p>
+
+        </div>
+
+        <div class="coming-list">
+
+          <span>
+            شمع خودرو
+            <b>فعال</b>
+          </span>
+
+          <span>
+            وایر شمع
+            <b>فعال</b>
+          </span>
+
+          <span>
+            فیلترها
+            <b>به‌زودی</b>
+          </span>
+
+          <span>
+            لوازم مصرفی
+            <b>به‌زودی</b>
+          </span>
+
+        </div>
+
       </div>
+
     </section>
 
+    <!-- About -->
     <section class="about-section container" id="about">
+
       <div class="about-mark">ی+</div>
-      <div><div class="eyebrow">درباره یدک‌پلاس</div><h2>خرید قطعه، با اطلاعات روشن‌تر</h2><p>یدک‌پلاس فروشگاهی برای عرضه قطعات خودرو است. در شروع فعالیت، تمرکز فروشگاه روی شمع و وایر خودرو قرار دارد و امکان افزودن محصولات و گروه‌های کالایی جدید در ساختار آن پیش‌بینی شده است.</p></div>
+
+      <div>
+
+        <div class="eyebrow">درباره یدک‌پلاس</div>
+
+        <h2>خرید قطعه، با اطلاعات روشن‌تر</h2>
+
+        <p>
+          یدک‌پلاس فروشگاهی برای عرضه قطعات خودرو است.
+          در شروع فعالیت، تمرکز فروشگاه روی شمع و وایر خودرو قرار دارد
+          و امکان افزودن محصولات و گروه‌های کالایی جدید در ساختار آن پیش‌بینی شده است.
+        </p>
+
+      </div>
+
     </section>
 
+    <!-- Contact -->
     <section class="contact-section" id="contact">
-      <div class="container contact-inner"><div><div class="eyebrow">ارتباط با ما</div><h2>برای انتخاب قطعه سوالی دارید؟</h2><p>پیش از سفارش، مدل خودرو و مشخصات قطعه موردنیازتان را آماده کنید.</p></div><a class="btn btn-primary" href="tel:09121234567">تماس با فروشگاه <span>←</span></a></div>
+
+      <div class="container contact-inner">
+
+        <div>
+
+          <div class="eyebrow">ارتباط با ما</div>
+
+          <h2>برای انتخاب قطعه سوالی دارید؟</h2>
+
+          <p>
+            پیش از سفارش، مدل خودرو و مشخصات قطعه موردنیازتان را آماده کنید.
+          </p>
+
+        </div>
+
+        <a class="btn btn-primary" href="tel:09121234567">
+          تماس با فروشگاه
+          <span>←</span>
+        </a>
+
+      </div>
+
     </section>
+
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
-    <div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">ی+</span><span><strong>یدک‌پلاس</strong><small>قطعه درست، انتخاب مطمئن</small></span></a><span>© تمامی حقوق برای فروشگاه یدک‌پلاس محفوظ است.</span><a href="#home">بازگشت به بالا ↑</a></div>
+
+    <div class="container footer-inner">
+
+      <a class="brand footer-brand" href="#home">
+
+        <span class="brand-mark">ی+</span>
+
+        <span>
+          <strong>یدک‌پلاس</strong>
+          <small>قطعه درست، انتخاب مطمئن</small>
+        </span>
+
+      </a>
+
+      <span>
+        © تمامی حقوق برای فروشگاه یدک‌پلاس محفوظ است.
+      </span>
+
+      <a href="#home">
+        بازگشت به بالا ↑
+      </a>
+
+    </div>
+
   </footer>
 
+  <!-- Cart -->
   <div class="overlay" id="overlay"></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید" aria-hidden="true">
-    <div class="drawer-head"><div><small>سفارش شما</small><h2>سبد خرید</h2></div><button id="closeCart" aria-label="بستن سبد">×</button></div>
-    <div class="cart-items" id="cartItems"><div class="cart-empty">سبد خرید شما هنوز خالی است.</div></div>
-    <div class="cart-footer"><div class="total-row"><span>جمع کل</span><strong id="cartTotal">۰ تومان</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">ادامه ثبت سفارش</button><small>این نسخه نمایشی است؛ پرداخت آنلاین هنوز متصل نشده است.</small></div>
+
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    aria-label="سبد خرید"
+    aria-hidden="true"
+  >
+
+    <div class="drawer-head">
+
+      <div>
+        <small>سفارش شما</small>
+        <h2>سبد خرید</h2>
+      </div>
+
+      <button id="closeCart" aria-label="بستن سبد">
+        ×
+      </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+
+      <div class="cart-empty">
+        سبد خرید شما هنوز خالی است.
+      </div>
+
+    </div>
+
+    <div class="cart-footer">
+
+      <div class="total-row">
+        <span>جمع کل</span>
+        <strong id="cartTotal">۰ تومان</strong>
+      </div>
+
+      <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+        ادامه ثبت سفارش
+      </button>
+
+      <small>
+        این نسخه نمایشی است؛ پرداخت آنلاین هنوز متصل نشده است.
+      </small>
+
+    </div>
+
   </aside>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
   <script src="script.js"></script>
+
 </body>
 </html>
+```
